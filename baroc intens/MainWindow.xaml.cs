@@ -277,6 +277,7 @@ public sealed partial class MainWindow : Window
                 Microsoft.UI.ColorHelper.FromArgb(255, 203, 213, 225)),
             Foreground = new Microsoft.UI.Xaml.Media.SolidColorBrush(Microsoft.UI.Colors.Black)
         };
+
         var feedback = new TextBlock
         {
             TextWrapping = TextWrapping.Wrap,
