@@ -772,6 +772,27 @@
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\LockScreenLogo.scale-200.png">
       <PackagePath>Assets\LockScreenLogo.scale-200.png</PackagePath>
     </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo1_groot.png">
+      <PackagePath>Assets\logos\Logo1_groot.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo2_groot.png">
+      <PackagePath>Assets\logos\Logo2_groot.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo3_groot.png">
+      <PackagePath>Assets\logos\Logo3_groot.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo4_groot.png">
+      <PackagePath>Assets\logos\Logo4_groot.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo5_groot.png">
+      <PackagePath>Assets\logos\Logo5_groot.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo6_groot.ico">
+      <PackagePath>Assets\logos\Logo6_groot.ico</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo6_groot.png">
+      <PackagePath>Assets\logos\Logo6_groot.png</PackagePath>
+    </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\SplashScreen.scale-200.png">
       <PackagePath>Assets\SplashScreen.scale-200.png</PackagePath>
     </AppxPackagedFile>

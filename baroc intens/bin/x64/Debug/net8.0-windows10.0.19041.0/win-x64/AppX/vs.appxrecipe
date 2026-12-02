@@ -28,7 +28,7 @@
     <AppXManifest Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
-      <Modified>2026-12-02T20:15:24.226</Modified>
+      <Modified>2026-12-02T21:15:21.660</Modified>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
@@ -38,11 +38,11 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\apphost.exe">
       <PackagePath>baroc intens.exe</PackagePath>
-      <Modified>2026-12-02T20:15:23.922</Modified>
+      <Modified>2026-12-02T21:15:20.724</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\baroc intens.dll">
       <PackagePath>baroc intens.dll</PackagePath>
-      <Modified>2026-12-02T20:15:23.918</Modified>
+      <Modified>2026-12-02T21:15:20.698</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.33\runtimes\win-x64\lib\net8.0\Microsoft.CSharp.dll">
       <PackagePath>Microsoft.CSharp.dll</PackagePath>
@@ -1022,35 +1022,63 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\baroc intens.deps.json">
       <PackagePath>baroc intens.deps.json</PackagePath>
-      <Modified>2026-11-20T09:00:49.693</Modified>
+      <Modified>2026-12-02T21:08:27.469</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\LockScreenLogo.scale-200.png">
       <PackagePath>Assets\LockScreenLogo.scale-200.png</PackagePath>
-      <Modified>2026-10-06T12:03:28.060</Modified>
+      <Modified>2026-12-02T21:17:39.784</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo1_groot.png">
+      <PackagePath>Assets\logos\Logo1_groot.png</PackagePath>
+      <Modified>2026-12-02T21:04:46.272</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo2_groot.png">
+      <PackagePath>Assets\logos\Logo2_groot.png</PackagePath>
+      <Modified>2026-12-02T21:04:50.205</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo3_groot.png">
+      <PackagePath>Assets\logos\Logo3_groot.png</PackagePath>
+      <Modified>2026-12-02T21:04:54.515</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo4_groot.png">
+      <PackagePath>Assets\logos\Logo4_groot.png</PackagePath>
+      <Modified>2026-12-02T21:04:58.666</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo5_groot.png">
+      <PackagePath>Assets\logos\Logo5_groot.png</PackagePath>
+      <Modified>2026-12-02T21:05:02.718</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo6_groot.ico">
+      <PackagePath>Assets\logos\Logo6_groot.ico</PackagePath>
+      <Modified>2026-12-02T21:07:42.303</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\logos\Logo6_groot.png">
+      <PackagePath>Assets\logos\Logo6_groot.png</PackagePath>
+      <Modified>2026-12-02T21:05:06.549</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\SplashScreen.scale-200.png">
       <PackagePath>Assets\SplashScreen.scale-200.png</PackagePath>
-      <Modified>2026-10-06T12:03:28.064</Modified>
+      <Modified>2026-12-02T21:17:39.822</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\Square150x150Logo.scale-200.png">
       <PackagePath>Assets\Square150x150Logo.scale-200.png</PackagePath>
-      <Modified>2026-10-06T12:03:28.065</Modified>
+      <Modified>2026-12-02T21:17:39.832</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\Square44x44Logo.scale-200.png">
       <PackagePath>Assets\Square44x44Logo.scale-200.png</PackagePath>
-      <Modified>2026-10-06T12:03:28.066</Modified>
+      <Modified>2026-12-02T21:17:39.836</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\Square44x44Logo.targetsize-24_altform-unplated.png">
       <PackagePath>Assets\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
-      <Modified>2026-10-06T12:03:28.066</Modified>
+      <Modified>2026-12-02T21:17:39.860</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\StoreLogo.png">
       <PackagePath>Assets\StoreLogo.png</PackagePath>
-      <Modified>2026-10-06T12:03:28.066</Modified>
+      <Modified>2026-12-02T21:17:39.864</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\Assets\Wide310x150Logo.scale-200.png">
       <PackagePath>Assets\Wide310x150Logo.scale-200.png</PackagePath>
-      <Modified>2026-10-06T12:03:28.066</Modified>
+      <Modified>2026-12-02T21:17:39.876</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\.nuget\packages\microsoft.web.webview2\1.0.3719.77\build\..\lib\Microsoft.Web.WebView2.Core.winmd">
       <PackagePath>Microsoft.Web.WebView2.Core.winmd</PackagePath>
@@ -1058,7 +1086,7 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\resources.pri">
       <PackagePath>resources.pri</PackagePath>
-      <Modified>2026-11-20T10:12:58.007</Modified>
+      <Modified>2026-12-02T21:08:27.936</Modified>
     </AppxPackagedFile>
   </ItemGroup>
   <ItemGroup>
