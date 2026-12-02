@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,6 +58,19 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "baroc intens\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\MainWindow.xaml.cs",
+              "RelativeToolTip": "baroc intens\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T10:05:30.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\MainWindow.xaml",
@@ -66,21 +79,7 @@
               "RelativeToolTip": "baroc intens\\MainWindow.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-20T10:05:55.02Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "baroc intens\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\MainWindow.xaml.cs",
-              "RelativeToolTip": "baroc intens\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAIwFwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T10:05:30.422Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-20T10:05:55.02Z"
             }
           ]
         }

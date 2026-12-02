@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("baroc intens")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7b3f08219bd34e187d6c7dbdec3d3f2b735156d6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("baroc intens")]
 [assembly: System.Reflection.AssemblyTitleAttribute("baroc intens")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

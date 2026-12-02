@@ -19,6 +19,24 @@ public sealed partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+        ApplyStableInputHoverAppearance(UsernameBox);
+        ApplyStableInputHoverAppearance(PasswordBox);
+    }
+
+    private static void ApplyStableInputHoverAppearance(Control input)
+    {
+        var backgroundBrush = new Microsoft.UI.Xaml.Media.SolidColorBrush(
+            Microsoft.UI.ColorHelper.FromArgb(255, 248, 250, 252));
+        var borderBrush = new Microsoft.UI.Xaml.Media.SolidColorBrush(
+            Microsoft.UI.ColorHelper.FromArgb(255, 203, 213, 225));
+        var foregroundBrush = new Microsoft.UI.Xaml.Media.SolidColorBrush(
+            Microsoft.UI.Colors.Black);
+
+        var resourcePrefix = input is ComboBox ? "ComboBox" : "TextControl";
+        input.Resources[$"{resourcePrefix}BackgroundPointerOver"] = backgroundBrush;
+        input.Resources[$"{resourcePrefix}BorderBrushPointerOver"] = borderBrush;
+        input.Resources[$"{resourcePrefix}ForegroundPointerOver"] = foregroundBrush;
+        input.Resources[$"{resourcePrefix}PlaceholderForegroundPointerOver"] = foregroundBrush;
     }
 
     private async void MainWindow_Loaded(object sender, RoutedEventArgs e)
@@ -233,6 +251,7 @@ public sealed partial class MainWindow : Window
                 Microsoft.UI.ColorHelper.FromArgb(255, 203, 213, 225)),
             Foreground = new Microsoft.UI.Xaml.Media.SolidColorBrush(Microsoft.UI.Colors.Black)
         };
+        ApplyStableInputHoverAppearance(customerSelector);
         if (existing is not null)
         {
             customerSelector.SelectedItem = customers.FirstOrDefault(customer => customer.Id == existing.CustomerId);
@@ -250,6 +269,7 @@ public sealed partial class MainWindow : Window
                 Microsoft.UI.ColorHelper.FromArgb(255, 203, 213, 225)),
             Foreground = new Microsoft.UI.Xaml.Media.SolidColorBrush(Microsoft.UI.Colors.Black)
         };
+        ApplyStableInputHoverAppearance(titleBox);
         var descriptionBox = new TextBox
         {
             Header = "Omschrijving *",
@@ -265,6 +285,7 @@ public sealed partial class MainWindow : Window
                 Microsoft.UI.ColorHelper.FromArgb(255, 203, 213, 225)),
             Foreground = new Microsoft.UI.Xaml.Media.SolidColorBrush(Microsoft.UI.Colors.Black)
         };
+        ApplyStableInputHoverAppearance(descriptionBox);
         var locationBox = new TextBox
         {
             Header = "Locatie *",
@@ -277,6 +298,7 @@ public sealed partial class MainWindow : Window
                 Microsoft.UI.ColorHelper.FromArgb(255, 203, 213, 225)),
             Foreground = new Microsoft.UI.Xaml.Media.SolidColorBrush(Microsoft.UI.Colors.Black)
         };
+        ApplyStableInputHoverAppearance(locationBox);
 
         var feedback = new TextBlock
         {
