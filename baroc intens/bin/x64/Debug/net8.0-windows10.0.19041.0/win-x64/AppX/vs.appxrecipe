@@ -28,7 +28,7 @@
     <AppXManifest Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
-      <Modified>2026-12-02T21:15:21.660</Modified>
+      <Modified>2026-12-04T08:31:44.103</Modified>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
@@ -38,11 +38,11 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\apphost.exe">
       <PackagePath>baroc intens.exe</PackagePath>
-      <Modified>2026-12-02T21:15:20.724</Modified>
+      <Modified>2026-12-04T08:31:43.319</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\source\repos\baroc intens\baroc intens\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\baroc intens.dll">
       <PackagePath>baroc intens.dll</PackagePath>
-      <Modified>2026-12-02T21:15:20.698</Modified>
+      <Modified>2026-12-04T08:31:43.284</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\joeyr\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.33\runtimes\win-x64\lib\net8.0\Microsoft.CSharp.dll">
       <PackagePath>Microsoft.CSharp.dll</PackagePath>
