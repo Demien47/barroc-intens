@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B9BA849F-45FB-6C20-C060-8667C5CAC63F}|baroc intens\\baroc intens.csproj|c:\\users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\baroc intens.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B9BA849F-45FB-6C20-C060-8667C5CAC63F}|baroc intens\\baroc intens.csproj|solutionrelative:baroc intens\\baroc intens.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9BA849F-45FB-6C20-C060-8667C5CAC63F}|baroc intens\\baroc intens.csproj|c:\\users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\.gitingore||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B9BA849F-45FB-6C20-C060-8667C5CAC63F}|baroc intens\\baroc intens.csproj|solutionrelative:baroc intens\\.gitingore||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B9BA849F-45FB-6C20-C060-8667C5CAC63F}|baroc intens\\baroc intens.csproj|c:\\users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\services\\incidentrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B9BA849F-45FB-6C20-C060-8667C5CAC63F}|baroc intens\\baroc intens.csproj|solutionrelative:baroc intens\\services\\incidentrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -22,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,6 +58,36 @@
             },
             {
               "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".gitingore",
+              "DocumentMoniker": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\.gitingore",
+              "RelativeDocumentMoniker": "baroc intens\\.gitingore",
+              "ToolTip": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\.gitingore",
+              "RelativeToolTip": "baroc intens\\.gitingore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T08:39:43.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "baroc intens",
+              "DocumentMoniker": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\baroc intens.csproj",
+              "RelativeDocumentMoniker": "baroc intens\\baroc intens.csproj",
+              "ToolTip": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\baroc intens.csproj",
+              "RelativeToolTip": "baroc intens\\baroc intens.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T08:36:54.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
               "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
@@ -62,7 +100,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "IncidentRequestService.cs",
               "DocumentMoniker": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\Services\\IncidentRequestService.cs",
               "RelativeDocumentMoniker": "baroc intens\\Services\\IncidentRequestService.cs",
@@ -75,7 +113,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "baroc intens\\MainWindow.xaml.cs",
@@ -87,7 +125,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\joeyr\\source\\repos\\baroc intens\\baroc intens\\MainWindow.xaml",
               "RelativeDocumentMoniker": "baroc intens\\MainWindow.xaml",
